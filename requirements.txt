@@ -1,0 +1,11 @@
+# Phase 0 verified on Windows ARM64, Python 3.14.4, CPU only.
+# Training machine (NVIDIA GPU) should install the CUDA build of torch/torchaudio instead.
+torch==2.14.1
+torchaudio==2.11.0
+demucs==4.1.0
+mir_eval==0.8.2
+pretty_midi==0.2.11.post0
+mido==1.3.3
+soundfile==0.14.0
+numpy==2.5.4
+streamlit==1.66.1

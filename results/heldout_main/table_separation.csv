@@ -1,0 +1,4 @@
+transcriber,condition,oracle_f1,mod_f1,mod_cost,modfilter_f1,modfilter_cost
+basicpitch,clean,0.4638,0.2582,0.2056,,
+mt3,clean,0.0177,0.0217,-0.004,0.0145,0.0032
+yourmt3,clean,0.9011,0.3729,0.5282,0.6053,0.2958

@@ -1,0 +1,5 @@
+condition,system,agnostic_onset_f1,agnostic_onset_offset_f1,aware_onset_f1,aware_onset_offset_f1
+clean,e2e-nemotron,0.0141,0.0012,0.0122,0.007
+clean,mod-nemotron,0.0191,0.0032,0.0605,0.0552
+clean,modfilter-nemotron,0.0134,0.0037,0.0806,0.0764
+clean,oracle-nemotron,0.0216,0.0041,0.0833,0.0761

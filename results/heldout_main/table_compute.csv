@@ -1,0 +1,12 @@
+condition,system,runs,remote,wall_seconds,peak_ram_mb,mean_cpu_percent,peak_gpu_memory_mb,mean_gpu_percent,torch_peak_reserved_mb
+clean,e2e-basicpitch,19,False,0.43,692.45,45.76,0.0,0.0,
+clean,e2e-mt3,19,False,15.85,1379.38,23.64,343.4,27.49,266.42
+clean,e2e-yourmt3,19,False,4.15,1617.88,17.57,2661.56,54.79,2567.68
+clean,mod-basicpitch,19,False,4.47,1400.34,55.81,946.74,26.06,856.0
+clean,mod-mt3,19,False,34.37,1603.52,24.63,1240.82,28.6,1144.0
+clean,mod-yourmt3,19,False,32.7,1878.09,19.04,2633.99,56.97,2522.0
+clean,modfilter-mt3,19,False,33.01,1642.26,24.55,1238.97,28.11,1142.53
+clean,modfilter-yourmt3,19,False,33.0,1735.63,21.67,2612.8,57.12,2520.0
+clean,oracle-basicpitch,19,False,2.2,700.24,56.32,1.99,0.0,
+clean,oracle-mt3,19,False,39.0,1381.04,21.66,581.39,25.3,370.0
+clean,oracle-yourmt3,19,False,14.01,1618.89,24.57,2725.72,53.93,2635.68

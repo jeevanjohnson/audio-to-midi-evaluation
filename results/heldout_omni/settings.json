@@ -1,0 +1,15 @@
+{
+  "run_id": "heldout_omni",
+  "systems": [
+    "e2e-nemotron",
+    "mod-nemotron",
+    "modfilter-nemotron",
+    "oracle-nemotron"
+  ],
+  "conditions": [
+    "clean"
+  ],
+  "excerpt_start_s": 30.0,
+  "excerpt_length_s": 30.0,
+  "dataset": "slakh_test_16k"
+}

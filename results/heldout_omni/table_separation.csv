@@ -1,0 +1,2 @@
+transcriber,condition,oracle_f1,mod_f1,mod_cost,modfilter_f1,modfilter_cost
+nemotron,clean,0.0833,0.0605,0.0228,0.0806,0.0027

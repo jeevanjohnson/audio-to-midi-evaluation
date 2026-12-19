@@ -1,0 +1,5 @@
+condition,system,runs,remote,wall_seconds,peak_ram_mb,mean_cpu_percent,peak_gpu_memory_mb,mean_gpu_percent,torch_peak_reserved_mb
+clean,e2e-nemotron,19,True,43.46,634.89,25.88,268.37,6.17,
+clean,mod-nemotron,19,True,148.28,1093.4,22.58,1075.75,6.07,856.0
+clean,modfilter-nemotron,19,True,137.15,1126.21,16.44,1036.7,3.56,856.0
+clean,oracle-nemotron,19,True,55.52,633.61,21.26,135.72,5.04,

@@ -1,0 +1,22 @@
+{
+  "run_id": "heldout_main",
+  "systems": [
+    "e2e-basicpitch",
+    "e2e-mt3",
+    "e2e-yourmt3",
+    "mod-basicpitch",
+    "mod-mt3",
+    "mod-yourmt3",
+    "modfilter-mt3",
+    "modfilter-yourmt3",
+    "oracle-basicpitch",
+    "oracle-mt3",
+    "oracle-yourmt3"
+  ],
+  "conditions": [
+    "clean"
+  ],
+  "excerpt_start_s": 30.0,
+  "excerpt_length_s": 30.0,
+  "dataset": "slakh_test_16k"
+}

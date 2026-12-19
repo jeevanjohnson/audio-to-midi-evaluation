@@ -1,0 +1,12 @@
+condition,system,agnostic_onset_f1,agnostic_onset_offset_f1,aware_onset_f1,aware_onset_offset_f1
+clean,e2e-basicpitch,0.4403,0.1775,,
+clean,e2e-mt3,0.0171,0.0024,0.0058,0.0026
+clean,e2e-yourmt3,0.8606,0.6338,0.8586,0.6965
+clean,mod-basicpitch,0.415,0.1674,0.2582,0.1083
+clean,mod-mt3,0.0223,0.0041,0.0217,0.014
+clean,mod-yourmt3,0.4278,0.2597,0.3729,0.2509
+clean,modfilter-mt3,0.011,0.0019,0.0145,0.0108
+clean,modfilter-yourmt3,0.5962,0.3526,0.6053,0.4377
+clean,oracle-basicpitch,0.5588,0.2533,0.4638,0.2133
+clean,oracle-mt3,0.0326,0.0099,0.0177,0.008
+clean,oracle-yourmt3,0.9041,0.7026,0.9011,0.7579

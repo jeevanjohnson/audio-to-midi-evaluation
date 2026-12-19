@@ -1,0 +1,3 @@
+# Copy to configs/local.yaml (git-ignored) and point work_dir at a drive with space.
+# The A2M_WORK_DIR environment variable overrides this.
+work_dir: E:/a2m-work
